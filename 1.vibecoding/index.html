@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Aprende Java 21, Spring Boot 3 y arquitectura de microservicios con proyectos reales. Cursos prácticos desde cero hasta nivel senior." />
+  <title>JavaCore Academy — Cursos de Java Moderno y Spring Boot</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+  <!-- Navegación principal -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#hero" class="brand" aria-label="Inicio de JavaCore Academy">
+        <span class="brand-icon" aria-hidden="true">{J}</span>
+        <span class="brand-name">JavaCore<span class="brand-accent">Academy</span></span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Navegación principal">
+        <ul class="nav-list">
+          <li><a href="#courses" class="nav-link">Cursos Online</a></li>
+          <li><a href="#roadmap" class="nav-link">Ruta</a></li>
+          <li><a href="#benefits" class="nav-link">Beneficios</a></li>
+          <li><a href="#pricing" class="nav-link">Precios</a></li>
+          <li><a href="#faq" class="nav-link">FAQ</a></li>
+        </ul>
+        <div class="nav-actions">
+          <a href="#pricing" class="btn btn-ghost btn-sm">Ver planes</a>
+          <a href="#contact" class="btn btn-primary btn-sm">Empieza gratis</a>
+        </div>
+      </nav>
+
+      <button
+        class="menu-toggle"
+        id="menuToggle"
+        type="button"
+        aria-label="Abrir menú de navegación"
+        aria-expanded="false"
+        aria-controls="mainNav"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Sección Hero -->
+    <section class="hero" id="hero">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <span class="badge-dot"></span>
+            Actualizado a Java 21 LTS &amp; Spring Boot 3.4
+          </div>
+          <h1 class="hero-title">
+            Domina <span class="text-gradient">Java Moderno</span> y construye sistemas backend de alto rendimiento
+          </h1>
+          <p class="hero-subtitle">
+            Aprende programación orientada a objetos, APIs REST, microservicios y buenas prácticas de arquitectura con proyectos reales revisados por ingenieros senior.
+          </p>
+          <div class="hero-cta">
+            <a href="#courses" class="btn btn-primary btn-lg">Explorar cursos</a>
+            <a href="#roadmap" class="btn btn-outline btn-lg">Ver ruta de aprendizaje</a>
+          </div>
+          <div class="hero-stats" aria-label="Estadísticas de la academia">
+            <div class="stat-item">
+              <strong class="stat-value">+14,500</strong>
+              <span class="stat-label">Estudiantes activos</span>
+            </div>
+            <div class="stat-item">
+              <strong class="stat-value">4.9 / 5</strong>
+              <span class="stat-label">Valoración promedio</span>
+            </div>
+            <div class="stat-item">
+              <strong class="stat-value">94%</strong>
+              <span class="stat-label">Mejora laboral en 6 meses</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Ventana interactiva de código Java -->
+        <div class="code-showcase" aria-label="Ejemplos interactivos de código Java">
+          <div class="code-window">
+            <div class="code-header">
+              <div class="window-dots" aria-hidden="true">
+                <span class="dot dot-red"></span>
+                <span class="dot dot-yellow"></span>
+                <span class="dot dot-green"></span>
+              </div>
+              <div class="code-tabs" role="tablist" aria-label="Ejemplos de Java">
+                <button class="code-tab active" role="tab" aria-selected="true" data-snippet="records">
+                  Course.java
+                </button>
+                <button class="code-tab" role="tab" aria-selected="false" data-snippet="spring">
+                  CourseController.java
+                </button>
+                <button class="code-tab" role="tab" aria-selected="false" data-snippet="threads">
+                  VirtualThreads.java
+                </button>
+              </div>
+              <button class="copy-btn" id="copyCodeBtn" type="button" title="Copiar código">
+                Copiar
+              </button>
+            </div>
+            <pre class="code-body"><code id="codeDisplay"></code></pre>
+            <div class="code-footer">
+              <span class="status-pill">● JDK 21 LTS listo</span>
+              <span class="code-meta" id="codeMeta">Records &amp; Pattern Matching</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ecosistema de tecnologías -->
+    <section class="tech-strip" aria-label="Tecnologías que aprenderás">
+      <div class="container">
+        <p class="tech-strip-label">Domina el stack más demandado por empresas globales</p>
+        <div class="tech-list">
+          <span class="tech-pill">Java 21 LTS</span>
+          <span class="tech-pill">Spring Boot 3</span>
+          <span class="tech-pill">Spring Security</span>
+          <span class="tech-pill">Hibernate &amp; JPA</span>
+          <span class="tech-pill">PostgreSQL</span>
+          <span class="tech-pill">Docker</span>
+          <span class="tech-pill">JUnit 5 &amp; Mockito</span>
+          <span class="tech-pill">Apache Kafka</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Catálogo de cursos -->
+    <section class="section" id="courses">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Catálogo de cursos</span>
+          <h2 class="section-title">Formación práctica para cada etapa de tu carrera</h2>
+          <p class="section-subtitle">
+            Filtra por nivel y explora el temario detallado de cada curso. Todos incluyen código fuente, ejercicios y certificado.
+          </p>
+        </div>
+
+        <div class="course-filters" role="group" aria-label="Filtrar cursos por nivel">
+          <button class="filter-btn active" type="button" data-level="all">Todos</button>
+          <button class="filter-btn" type="button" data-level="beginner">Principiante</button>
+          <button class="filter-btn" type="button" data-level="intermediate">Intermedio</button>
+          <button class="filter-btn" type="button" data-level="advanced">Avanzado</button>
+        </div>
+
+        <div class="courses-grid" id="coursesGrid">
+          <!-- Las tarjetas se renderizan dinámicamente desde index.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Ruta de aprendizaje -->
+    <section class="section section-alt" id="roadmap">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Ruta recomendada</span>
+          <h2 class="section-title">Tu camino de cero a Backend Java Senior</h2>
+          <p class="section-subtitle">
+            Un plan estructurado paso a paso para que nunca te sientas perdido sobre qué estudiar después.
+          </p>
+        </div>
+
+        <div class="roadmap-grid">
+          <article class="roadmap-card">
+            <span class="step-number">01</span>
+            <h3>Fundamentos y POO</h3>
+            <p>Domina la sintaxis moderna de Java 21, tipos de datos, colecciones, genéricos, lambdas y Streams API.</p>
+            <span class="roadmap-duration">Semanas 1 – 4</span>
+          </article>
+
+          <article class="roadmap-card">
+            <span class="step-number">02</span>
+            <h3>Spring Boot y APIs REST</h3>
+            <p>Construye servicios web robustos con Spring Web, validación, persistencia con JPA/Hibernate y PostgreSQL.</p>
+            <span class="roadmap-duration">Semanas 5 – 9</span>
+          </article>
+
+          <article class="roadmap-card">
+            <span class="step-number">03</span>
+            <h3>Seguridad y Testing</h3>
+            <p>Protege tus endpoints con JWT y OAuth2, y garantiza calidad con pruebas unitarias y de integración en JUnit 5.</p>
+            <span class="roadmap-duration">Semanas 10 – 13</span>
+          </article>
+
+          <article class="roadmap-card">
+            <span class="step-number">04</span>
+            <h3>Microservicios y Cloud</h3>
+            <p>Diseña arquitecturas distribuidas con Spring Cloud, mensajería con Kafka, contenedores Docker y despliegue CI/CD.</p>
+            <span class="roadmap-duration">Semanas 14 – 18</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Beneficios -->
+    <section class="section" id="benefits">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Metodología</span>
+          <h2 class="section-title">Aprende escribiendo código real, no solo viendo videos</h2>
+        </div>
+
+        <div class="benefits-grid">
+          <article class="benefit-card">
+            <div class="benefit-icon" aria-hidden="true">⚡</div>
+            <h3>Proyectos de nivel productivo</h3>
+            <p>Construye un e-commerce, una pasarela de pagos y un sistema bancario distribuido listos para tu portafolio.</p>
+          </article>
+
+          <article class="benefit-card">
+            <div class="benefit-icon" aria-hidden="true">🧪</div>
+            <h3>Revisión de Pull Requests</h3>
+            <p>Recibe retroalimentación directa sobre arquitectura, principios SOLID y rendimiento en tu código Java.</p>
+          </article>
+
+          <article class="benefit-card">
+            <div class="benefit-icon" aria-hidden="true">🎯</div>
+            <h3>Preparación para entrevistas</h3>
+            <p>Simulacros técnicos, preguntas frecuentes sobre la JVM, concurrencia y retos de live coding.</p>
+          </article>
+
+          <article class="benefit-card">
+            <div class="benefit-icon" aria-hidden="true">📜</div>
+            <h3>Certificación verificable</h3>
+            <p>Obtén certificados con enlace público para validar tus habilidades en LinkedIn y ante reclutadores.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonios -->
+    <section class="section section-alt" id="testimonials">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Comunidad</span>
+          <h2 class="section-title">Lo que dicen nuestros egresados</h2>
+        </div>
+
+        <div class="testimonials-grid">
+          <blockquote class="testimonial-card">
+            <p class="testimonial-text">
+              “Empecé sin saber nada de backend y en cinco meses conseguí mi primer puesto como Java Developer. Los proyectos con Spring Boot marcaron la diferencia en mi entrevista.”
+            </p>
+            <footer class="testimonial-author">
+              <div class="author-avatar" aria-hidden="true">CR</div>
+              <div>
+                <strong>Camila Rojas</strong>
+                <span>Backend Developer en FinTech Latam</span>
+              </div>
+            </footer>
+          </blockquote>
+
+          <blockquote class="testimonial-card">
+            <p class="testimonial-text">
+              “Ya trabajaba con Java 8 en una empresa tradicional. Este programa me ayudó a actualizarme a Java 21, Virtual Threads y microservicios con Docker de forma muy clara.”
+            </p>
+            <footer class="testimonial-author">
+              <div class="author-avatar" aria-hidden="true">DM</div>
+              <div>
+                <strong>Diego Mendoza</strong>
+                <span>Senior Java Engineer en CloudScale</span>
+              </div>
+            </footer>
+          </blockquote>
+
+          <blockquote class="testimonial-card">
+            <p class="testimonial-text">
+              “El módulo de testing con JUnit 5 y Testcontainers vale oro. Hoy escribo código mucho más limpio y confiable en mi equipo.”
+            </p>
+            <footer class="testimonial-author">
+              <div class="author-avatar" aria-hidden="true">LV</div>
+              <div>
+                <strong>Lucía Vargas</strong>
+                <span>Software Engineer en MercaTech</span>
+              </div>
+            </footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- Planes y precios -->
+    <section class="section" id="pricing">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Inversión</span>
+          <h2 class="section-title">Planes flexibles para tu ritmo de aprendizaje</h2>
+          <p class="section-subtitle">
+            Cancela cuando quieras. Todos los planes incluyen garantía de satisfacción de 14 días.
+          </p>
+        </div>
+
+        <div class="billing-toggle" aria-label="Cambiar frecuencia de facturación">
+          <span class="billing-label active" id="monthlyLabel">Mensual</span>
+          <button
+            type="button"
+            class="switch-btn"
+            id="billingSwitch"
+            role="switch"
+            aria-checked="false"
+            aria-label="Activar facturación anual"
+          >
+            <span class="switch-thumb"></span>
+          </button>
+          <span class="billing-label" id="annualLabel">
+            Anual <span class="save-badge">Ahorra 25%</span>
+          </span>
+        </div>
+
+        <div class="pricing-grid">
+          <article class="pricing-card">
+            <h3>Estudiante</h3>
+            <p class="pricing-desc">Ideal para dar tus primeros pasos con Java moderno.</p>
+            <div class="price-box">
+              <span class="price-currency">$</span>
+              <span class="price-amount" data-monthly="19" data-annual="14">19</span>
+              <span class="price-period">/ mes</span>
+            </div>
+            <ul class="pricing-features">
+              <li>Acceso a cursos de nivel Principiante</li>
+              <li>Ejercicios prácticos y repositorios</li>
+              <li>Acceso a la comunidad en Discord</li>
+              <li>Certificados de finalización</li>
+            </ul>
+            <a href="#contact" class="btn btn-outline btn-block">Elegir Estudiante</a>
+          </article>
+
+          <article class="pricing-card pricing-featured">
+            <span class="featured-tag">Más popular</span>
+            <h3>Pro Full-Access</h3>
+            <p class="pricing-desc">Todo lo necesario para convertirte en Backend Java Senior.</p>
+            <div class="price-box">
+              <span class="price-currency">$</span>
+              <span class="price-amount" data-monthly="39" data-annual="29">39</span>
+              <span class="price-period">/ mes</span>
+            </div>
+            <ul class="pricing-features">
+              <li>Acceso ilimitado a todos los cursos</li>
+              <li>Revisión de código por mentores senior</li>
+              <li>2 sesiones de mentoría en vivo al mes</li>
+              <li>Simulacros de entrevistas técnicas</li>
+              <li>Proyectos con arquitectura de producción</li>
+            </ul>
+            <a href="#contact" class="btn btn-primary btn-block">Comenzar con Pro</a>
+          </article>
+
+          <article class="pricing-card">
+            <h3>Equipos</h3>
+            <p class="pricing-desc">Capacita a tu equipo de ingeniería con seguimiento dedicado.</p>
+            <div class="price-box">
+              <span class="price-currency">$</span>
+              <span class="price-amount" data-monthly="79" data-annual="59">79</span>
+              <span class="price-period">/ asiento</span>
+            </div>
+            <ul class="pricing-features">
+              <li>Todo lo incluido en el plan Pro</li>
+              <li>Panel de métricas y progreso del equipo</li>
+              <li>Talleres privados sobre Spring y Cloud</li>
+              <li>Facturación empresarial y soporte prioritario</li>
+            </ul>
+            <a href="#contact" class="btn btn-outline btn-block">Contactar ventas</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Preguntas frecuentes -->
+    <section class="section section-alt" id="faq">
+      <div class="container faq-container">
+        <div class="section-header">
+          <span class="section-eyebrow">Preguntas frecuentes</span>
+          <h2 class="section-title">Resolvemos tus dudas</h2>
+        </div>
+
+        <div class="faq-list" id="faqList">
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">
+              <span>¿Necesito experiencia previa programando para empezar?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>No. El curso de Fundamentos de Java 21 inicia desde la instalación del entorno (JDK e IntelliJ IDEA) y explica lógica de programación paso a paso.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">
+              <span>¿Qué versión de Java y herramientas se utilizan?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Trabajamos con Java 21 LTS, Spring Boot 3, Maven, Docker, PostgreSQL e IntelliJ IDEA Community (gratuito), manteniendo todo actualizado con el estándar de la industria.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">
+              <span>¿Las clases son en vivo o grabadas?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Las lecciones principales están grabadas en alta definición para que estudies a tu propio ritmo, complementadas con sesiones semanales en vivo para resolver dudas y revisar proyectos.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">
+              <span>¿Los certificados tienen validez profesional?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Sí, al completar cada curso y aprobar su proyecto práctico recibes un certificado digital con código único verificable que puedes agregar directamente a tu perfil de LinkedIn.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA final / Registro gratuito -->
+    <section class="section cta-section" id="contact">
+      <div class="container">
+        <div class="cta-box">
+          <div class="cta-copy">
+            <span class="section-eyebrow">Clase gratuita de prueba</span>
+            <h2>Recibe gratis el primer módulo de Java 21 + Guía PDF de Spring Boot</h2>
+            <p>Déjanos tu correo y te enviaremos acceso inmediato a 5 lecciones prácticas y una hoja de ruta descargable.</p>
+          </div>
+
+          <form class="signup-form" id="signupForm" novalidate>
+            <div class="form-group">
+              <label for="studentName">Tu nombre</label>
+              <input type="text" id="studentName" name="name" placeholder="Ej. Alejandro Torres" required />
+            </div>
+            <div class="form-group">
+              <label for="studentEmail">Correo electrónico</label>
+              <input type="email" id="studentEmail" name="email" placeholder="tu@correo.com" required />
+            </div>
+            <div class="form-group">
+              <label for="studentLevel">Tu nivel actual</label>
+              <select id="studentLevel" name="level">
+                <option value="beginner">Principiante (empiezo desde cero)</option>
+                <option value="intermediate">Intermedio (conozco bases de Java)</option>
+                <option value="advanced">Avanzado (busco arquitectura y Spring Cloud)</option>
+              </select>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block">Obtener acceso gratuito</button>
+            <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Pie de página -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#hero" class="brand">
+          <span class="brand-icon" aria-hidden="true">{J}</span>
+          <span class="brand-name">JavaCore<span class="brand-accent">Academy</span></span>
+        </a>
+        <p>Formación especializada en Java moderno, Spring Boot y arquitectura de software para desarrolladores en español.</p>
+      </div>
+
+      <div class="footer-links">
+        <div>
+          <h4>Academia</h4>
+          <ul>
+            <li><a href="#courses">Cursos</a></li>
+            <li><a href="#roadmap">Ruta de aprendizaje</a></li>
+            <li><a href="#pricing">Precios</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Recursos</h4>
+          <ul>
+            <li><a href="#faq">Preguntas frecuentes</a></li>
+            <li><a href="#contact">Clase gratuita</a></li>
+            <li><a href="#testimonials">Casos de éxito</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span id="currentYear"></span> JavaCore Academy. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- Modal de detalle del curso -->
+  <div class="modal-backdrop" id="courseModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-dialog">
+      <button class="modal-close" id="closeModalBtn" type="button" aria-label="Cerrar ventana">&times;</button>
+      <span class="course-level-badge" id="modalLevel"></span>
+      <h3 class="modal-title" id="modalTitle"></h3>
+      <p class="modal-desc" id="modalDescription"></p>
+      <div class="modal-meta" id="modalMeta"></div>
+      <h4 class="modal-syllabus-heading">Temario principal</h4>
+      <ul class="modal-syllabus" id="modalSyllabus"></ul>
+      <div class="modal-actions">
+        <a href="#contact" class="btn btn-primary" id="modalEnrollBtn">Solicitar clase gratuita</a>
+        <button type="button" class="btn btn-ghost" id="modalDismissBtn">Seguir explorando</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="index.js"></script>
+</body>
+</html>
